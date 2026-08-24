@@ -1,0 +1,138 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+main{
+    background-image: url("../IMAGES/photo-main.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    font-size: 80px !important;
+    font-weight: bold;
+}
+
+h3{
+    width: fit-content;
+}
+
+.details{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    transform: translateY(-160px);
+    height: 115px;
+}
+
+.col-md-4{
+    height: 355px;
+}
+
+svg{
+    width: 30px;
+    height: 30px;
+    color: #646464;
+}
+
+.sec,
+.why-us{
+    transform: translateY(80px);
+}
+
+.sec .container .row,
+.logos{
+    gap: 40px;
+}
+
+.links-one,
+.links-two,
+.email{
+    width: fit-content;
+}
+
+.links-two{
+    transform: translateY(20px);
+}
+
+.email{
+    transform: translateY(70px);
+}
+
+form{
+    transform: translateY(-30px);
+}
+
+.logos{
+    transform: translateY(-80px);
+}
+
+.info{
+    width: 500px;
+}
+
+.Discount{
+    transform: translateY(80px);
+    background-image: url("../IMAGES/discount.jpeg");
+    height: 600px;
+    background-size: cover;
+}
+
+.Discount .info p{
+    width: 600px;
+}
+
+.why-us{
+    transform: translateY(130px);
+}
+
+footer{
+    transform: translateY(230px);
+}
+
+.logoos{
+    gap: 20px;
+}
+
+@media (max-width: 991px) {
+    .why-us{
+        transform: translateY(750px);
+   }
+
+    footer{
+        transform: translateY(1430px);
+    }
+}
+
+@media (max-width: 767px) {
+    .why-us{
+        transform: translateY(800px);
+   }
+
+   .logos{
+    gap: 20px;
+}
+
+   .Discount .info p{
+        font-size: 15px;
+        width: 250px;
+   }
+
+    footer{
+        transform: translateY(1550px);
+    }
+}
